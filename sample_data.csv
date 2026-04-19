@@ -1,0 +1,7 @@
+username,comment_text,followers,following,posts,bio_present,dp_present,likes
+legit_user1,This is a wonderful photo!,1200,800,45,True,True,60
+spam_bot_99,WIN FREE IPHONE CLICK LINK,5,5000,0,False,False,0
+crypto_guy,DM me for crypto signals now,50,3000,10,False,True,1
+normal_person,Happy Birthday!,300,310,120,True,True,25
+user987654321,Check out my profile for followers,2,4500,1,False,False,0
+highly_active,Check this out!,1000,200,50,True,True,600
